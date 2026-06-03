@@ -11,11 +11,11 @@
     bd.className = "modal-backdrop";
     bd.innerHTML = `
       <div class="modal" role="dialog" aria-modal="true" aria-label="Policy Notice">
-        <h3>Policy Notice</h3>
-        <p>Are you accepting our policy to play the game? This notice is informational and does not block access.</p>
+        <h3>Age Verification</h3>
+        <p>You must be 18 or older to enter this site.</p>
         <div class="modal-actions">
-          <button class="btn" id="age-yes">Yes, Accept</button>
-          <button class="btn ghost" id="age-no">Close</button>
+          <button class="btn" id="age-yes">I am 18 or older,</button>
+          <button class="btn ghost" id="age-no">I am under 18</button>
         </div>
       </div>`;
     document.body.appendChild(bd);
